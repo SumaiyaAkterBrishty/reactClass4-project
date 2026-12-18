@@ -1,11 +1,11 @@
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
 
 function Header() {
   return (
   <>
   <h1>Header</h1>
 
-  <Link to="/product">Products</Link>
+  {/* <Link to="/product"></Link> */}
   </>
   )
 }

@@ -6,7 +6,7 @@ import mercedes from '../../assets/Mercedes.png'
 
 const Products = () => {
 
-  let Product=[
+  let Product =[
  
     {
 
