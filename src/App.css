@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+@import "tailwindcss";
+
+ /* font-family: "Edu VIC WA NT Hand", cursive; */
+
+ @theme{
+
+    --font-eduVICWANTHand:"Edu VIC WA NT Hand", cursive;
+ }
